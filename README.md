@@ -22,3 +22,11 @@ Aplicația nu cere permisiuni de locație, nu implementează `MockLocationProvid
 ```
 
 APK-ul rezultat va fi în `app/build/outputs/apk/debug/app-debug.apk`.
+
+## Deschidere în Android Studio
+
+Deschide folderul proiectului, nu fișierul APK:
+
+`/home/sebi/Documents/Codex/2026-12-04/yo-x20`
+
+În Android Studio alege **Open**, selectează acest folder și lasă Gradle Sync să se finalizeze. Aplicația este un simulator intern; harta satelitară și OSRM au nevoie de internet pe dispozitiv.
